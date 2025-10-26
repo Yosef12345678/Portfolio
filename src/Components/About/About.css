@@ -1,0 +1,84 @@
+.about{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:80px;
+  margin:80px 170px;
+}
+.about-title{
+  position:relative;
+}
+.about-title h1{
+  padding:0px 30px;
+  font-size:80px;
+  font-weight:600;
+}
+.about-title img{
+  position:absolute;
+  bottom:0;
+  right:0;
+  z-index:-1;
+
+}
+.about-sections{
+  display:flex;
+  gap:80px;
+
+}
+.about-sections img{
+   width: 250px;         /* controls how wide the image is */
+  height: 350px;        /* optional: fix height if you want a perfect square */
+  object-fit: cover;    /* crops the image nicely inside the frame */
+  
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* soft shadow for depth */
+  
+
+
+  
+  
+}
+.about-right{
+  display:flex;
+  flex-direction: column;
+  gap:80px;
+
+}
+.about-para{
+  display:flex;
+  flex-direction: column;
+  gap:20px;
+  font-family:24px ;
+  font-weight: 500;
+}
+.about-skills{
+  display:flex;
+  flex-direction: column;
+  gap:20px;
+
+}
+.about-skill{
+  display:flex;
+  gap:100px;
+  align-items:center;
+}
+.about-skill p{
+  min-width:150px;
+  front-size:24px;
+  front-weight:500;
+}
+.about-skill hr{
+  outline:none;
+  border:none;
+  width:50%;
+  height:8px;
+  border-radius:50px;
+background: linear-gradient(264deg, #DF8908, #B415FF 100%);
+}
+.about-achievments{
+  display:flex;
+ 
+  width:100%;
+  justify-content:space-around;
+  margin-bottom:80px;
+}

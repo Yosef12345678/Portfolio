@@ -1,0 +1,64 @@
+.hero{
+  display:flex;
+  align-items: center;
+  flex-direction:column;
+  gap:35px;
+}
+.hero img {
+  margin-top: 150px;
+  width: 250px;       /* bigger size */
+  height: 250px;      /* keep equal to width for perfect circle */
+  border-radius: 50%; /* makes it round */
+  object-fit: cover;  /* ensures the image fills the circle nicely */
+  border: 3px solid #8B4513; /* optional border */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); /* optional shadow */
+}
+
+
+
+.hero h1{
+  text-align:center;
+  width:70%;
+  font-size:90px;
+  font-weight:600;
+}
+.hero h1 span {
+  background: linear-gradient(270deg, #9e9e9e 10%, #7e3501 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero p{
+  width:50%;
+  text-align:center;
+  font-size: 24px;
+  line-height:40px;
+}
+.hero-action{
+  display:flex;
+  align-items:center;
+  gap:25px;
+  font: size 24px;font-weight:500;
+  margin-bottom:50px;
+
+}
+.hero-connect{
+  padding:25px 45px; 
+  border-radius:50px;
+  background: linear-gradient(270deg, #dabebe 10%, #ff6a00 100%);
+  cursor:pointer;
+  color:antiquewhite
+}
+.hero-resume{
+ padding:25px 45px; 
+  border-radius:50px;
+ border:2px solid white;
+  cursor:pointer;
+  color:antiquewhite
+}
+.hero-connect:hover{
+ border:2px solid white;
+}
+.hero-resume:hover{
+ border-color:#7e3501;
+}
